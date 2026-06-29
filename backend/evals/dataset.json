@@ -1,0 +1,96 @@
+{
+  "corpus": [
+    {
+      "filename": "fitness.md",
+      "content": "# Strength Training\n\nProgressive overload is the gradual increase of stress placed on the body during training. It is the core driver of long-term muscle growth and strength gains.\n\n## Creatine\n\nCreatine monohydrate increases water retention inside muscle cells and improves high-intensity output. A common protocol is 5 grams per day taken consistently, with no loading phase required.\n\n## Protein\n\nFor muscle building, a frequently cited target is 1.6 grams of protein per kilogram of bodyweight per day, spread across several meals."
+    },
+    {
+      "filename": "finance.md",
+      "content": "# Personal Finance\n\nAn emergency fund should cover three to six months of essential expenses, held in a liquid savings account.\n\n## Retirement\n\nA Roth IRA uses after-tax contributions and grows tax-free; qualified withdrawals in retirement are not taxed. For 2024 the contribution limit is 7000 dollars for those under fifty.\n\n## Investing Costs\n\nThe expense ratio is the annual fee a fund charges as a percentage of assets. A low-cost index fund might charge an expense ratio of 0.03 percent, while an actively managed fund could charge over 1 percent."
+    },
+    {
+      "filename": "productivity.md",
+      "content": "# Productivity Systems\n\nDeep work is the ability to focus without distraction on a cognitively demanding task. It is contrasted with shallow work, which is logistical and low-value.\n\n## Pomodoro\n\nThe Pomodoro Technique breaks work into focused intervals of 25 minutes separated by short five-minute breaks. After four intervals you take a longer break.\n\n## Task Capture\n\nGetting Things Done, often abbreviated GTD, is a method built around capturing every task in a trusted external system so the mind is free to focus."
+    },
+    {
+      "filename": "health.md",
+      "content": "# Health Basics\n\nSlow-wave sleep, also called deep sleep, is when the body releases most of its growth hormone and performs the bulk of physical recovery. Most adults need seven to nine hours of sleep nightly.\n\n## Cardio\n\nVO2 max is the maximum rate of oxygen your body can use during intense exercise. It is one of the strongest predictors of cardiovascular fitness and longevity.\n\n## Hydration\n\nA practical hydration guideline is to drink roughly thirty to thirty-five milliliters of water per kilogram of bodyweight per day."
+    },
+    {
+      "filename": "cooking.md",
+      "content": "# Cooking Science\n\nThe Maillard reaction is a chemical reaction between amino acids and reducing sugars that gives browned food its distinctive flavor. It begins meaningfully around 140 degrees Celsius.\n\n## Bread\n\nBakers describe dough using hydration percentage, the weight of water relative to flour. A typical sourdough loaf uses about 75 percent hydration for an open, airy crumb."
+    }
+  ],
+  "questions": [
+    {
+      "question": "How much creatine should I take each day?",
+      "answer_span": "5 grams per day",
+      "category": "semantic"
+    },
+    {
+      "question": "What is the main driver of long-term muscle growth?",
+      "answer_span": "Progressive overload",
+      "category": "semantic"
+    },
+    {
+      "question": "How much protein per kilogram for building muscle?",
+      "answer_span": "1.6 grams of protein per kilogram",
+      "category": "numeric"
+    },
+    {
+      "question": "How many months of expenses should an emergency fund cover?",
+      "answer_span": "three to six months",
+      "category": "semantic"
+    },
+    {
+      "question": "What is the 2024 Roth IRA contribution limit?",
+      "answer_span": "7000 dollars",
+      "category": "numeric"
+    },
+    {
+      "question": "What expense ratio might a low-cost index fund charge?",
+      "answer_span": "0.03 percent",
+      "category": "numeric"
+    },
+    {
+      "question": "How long is a single Pomodoro interval?",
+      "answer_span": "25 minutes",
+      "category": "numeric"
+    },
+    {
+      "question": "What does GTD stand for and what is the core idea?",
+      "answer_span": "Getting Things Done",
+      "category": "keyword"
+    },
+    {
+      "question": "What is the ability to focus without distraction called?",
+      "answer_span": "Deep work",
+      "category": "semantic"
+    },
+    {
+      "question": "When does the body release most growth hormone?",
+      "answer_span": "Slow-wave sleep",
+      "category": "semantic"
+    },
+    {
+      "question": "What does VO2 max measure?",
+      "answer_span": "maximum rate of oxygen",
+      "category": "keyword"
+    },
+    {
+      "question": "At what temperature does the Maillard reaction begin?",
+      "answer_span": "140 degrees Celsius",
+      "category": "numeric"
+    },
+    {
+      "question": "What hydration percentage is typical for sourdough?",
+      "answer_span": "75 percent hydration",
+      "category": "keyword"
+    },
+    {
+      "question": "How much water should I drink per kilogram of bodyweight?",
+      "answer_span": "thirty to thirty-five milliliters",
+      "category": "semantic"
+    }
+  ]
+}
