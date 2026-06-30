@@ -5,9 +5,9 @@
       │                   ├── reciprocal_rank_fusion ── cross-encoder rerank ── top_k
       └── keyword_search ─┘
 
-Both base searches run concurrently. Fusion merges them into a high-recall shortlist;
-the cross-encoder then re-ranks for precision. `rerank` can be disabled to measure the
-contribution of each stage (used by the evals harness).
+Fusion merges the two base searches into a high-recall shortlist; the cross-encoder
+then re-ranks for precision. `rerank` can be disabled to measure the contribution of
+each stage (used by the evals harness).
 """
 
 from __future__ import annotations
@@ -37,10 +37,11 @@ async def retrieve(
     candidate_k = candidate_k or settings.retrieval_top_k
     top_k = top_k or settings.rerank_top_k
 
-    vector_results, keyword_results = await asyncio.gather(
-        vector_search(session, query, candidate_k),
-        keyword_search(session, query, candidate_k),
-    )
+    # Run the two searches sequentially: a single AsyncSession cannot service
+    # concurrent operations (it provisions one connection at a time). The latency
+    # cost is small and correctness matters more than overlapping two fast queries.
+    vector_results = await vector_search(session, query, candidate_k)
+    keyword_results = await keyword_search(session, query, candidate_k)
 
     fused = reciprocal_rank_fusion([vector_results, keyword_results])
 
