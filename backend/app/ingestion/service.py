@@ -46,5 +46,9 @@ async def ingest_document(
 
     session.add(document)
     await session.commit()
-    await session.refresh(document)
+    # Refresh only the server-generated timestamp. A full refresh would expire the
+    # already-populated `chunks` relationship, and reading it later (e.g. to count
+    # chunks) would trigger a lazy load — which async sessions cannot do outside an
+    # await, raising MissingGreenlet. The chunks list is already in memory here.
+    await session.refresh(document, attribute_names=["created_at"])
     return document
